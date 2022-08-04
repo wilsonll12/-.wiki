@@ -1,0 +1,1 @@
+[Nancy and Paul Pelosi are trading large — with a wealth of hypocrisy](https://nypost.com/2022/07/23/nancy-and-paul-pelosi-are-trading-large-with-a-wealth-of-hypocrisy/)
