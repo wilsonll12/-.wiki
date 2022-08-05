@@ -1,0 +1,2 @@
+[FITTON: NANCY PELOSI INSIDER TRADING SCANDAL? FTC SHOULD INVESTIGATE!](https://www.judicialwatch.org/videos/fitton-nancy-pelosi-insider-trading-scandal-ftc-should-investigate/)
+"US House of Representatives Speaker Nancy Pelosi arrived in Taiwan on August 2. We view her visit as a clear provocation, which is in line with the United States’ aggressive policy aimed at comprehensively containing China," the statement reads.
