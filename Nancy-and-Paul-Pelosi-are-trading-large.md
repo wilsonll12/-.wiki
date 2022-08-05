@@ -1,4 +1,6 @@
 [Nancy and Paul Pelosi are trading large — with a wealth of hypocrisy](https://nypost.com/2022/07/23/nancy-and-paul-pelosi-are-trading-large-with-a-wealth-of-hypocrisy/)
+
+
 Democrats have carved out quite a niche for themselves as the party of the have-nots, even if it’s mostly a hypocritical marketing ploy. Bernie Sanders, the socialist, lives a pretty non-socialist life with a town house, a vacation home and [all the comforts of the bourgeoisie ](https://nypost.com/2020/02/21/the-million-dollar-property-listings-of-bernie-sanders-and-mike-bloomberg/)while he claims to champion the proletariat.
 
 There’s no shortage of similar examples. Recall the late Massachusetts senator and liberal icon Teddy Kennedy’s support of forced busing while sending his kids to private school back in the 1970s. The latest of these “freedom for me but not for thee” ­hypocrisies involves the matter of Paul Pelosi, the octogenarian hubby of Nancy Pelosi, the octogenarian lefty speaker of the House of Representatives.
